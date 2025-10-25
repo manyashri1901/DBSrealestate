@@ -1,0 +1,96 @@
+/* --- Dashboard Container --- */
+.dashboard-container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+/* --- Gradient Title --- */
+.dashboard-container h2 {
+  text-align: center;
+  margin-bottom: 2rem; /* More spacing */
+  font-size: 2rem;
+  font-weight: 700;
+  background: linear-gradient(90deg, var(--primary-purple), var(--accent-pink));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* --- Stats Grid --- */
+.dashboard-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem; /* More gap */
+  margin-bottom: 40px;
+}
+
+/* --- Attractive Stat Card --- */
+.stat-card {
+  background-color: #fff;
+  padding: 1.5rem;
+  border-radius: 12px;
+  text-align: left;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  border-top: 4px solid var(--primary-purple);
+}
+
+.stat-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.1);
+}
+
+.stat-card h3 {
+  margin-bottom: 0.5rem;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #777;
+  text-transform: uppercase;
+}
+
+.stat-card p {
+  font-size: 2.25rem;
+  font-weight: 700;
+  color: var(--deep-blue-text);
+  margin: 0;
+}
+
+/* --- Color Variations --- */
+.stat-card.purple {
+  border-top-color: var(--primary-purple);
+}
+.stat-card.purple p {
+  color: var(--primary-purple);
+}
+
+.stat-card.pink {
+  border-top-color: var(--accent-pink);
+}
+.stat-card.pink p {
+  color: var(--accent-pink);
+}
+
+.stat-card.blue {
+  border-top-color: var(--light-blue);
+}
+.stat-card.blue p {
+  color: #007bff;
+}
+
+/* --- UPGRADED Charts Area --- */
+.dashboard-charts {
+  position: relative;
+  /* Give the chart a specific height */
+  height: 400px; 
+  padding: 1rem;
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+}
+
+/* --- (NEW) Style for the chart canvas --- */
+.dashboard-charts canvas {
+  /* This adds the "pop" effect */
+  filter: drop-shadow(0 6px 15px rgba(106, 17, 203, 0.15));
+}

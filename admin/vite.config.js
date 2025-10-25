@@ -1,0 +1,20 @@
+    import { defineConfig } from 'vite'
+    import react from '@vitejs/plugin-react'
+    
+    // https://vitejs.dev/config/
+    export default defineConfig({
+      plugins: [react()],
+      server: {
+        port: 5174, // Your admin app's port
+        proxy: {
+          // This tells Vite to send any request 
+          // starting with /api to your backend
+          '/api': {
+            target: 'http://localhost:5000', // Your backend server
+            changeOrigin: true,
+          }
+        }
+      }
+    })
+    
+

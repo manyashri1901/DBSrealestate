@@ -1,0 +1,138 @@
+/* --- Main Container --- */
+.manage-properties-container {
+  padding: 2rem 2.5rem;
+  max-width: 1000px;
+  margin: 40px auto;
+  background-color: #fff; /* Clean white */
+  border-radius: 12px;
+  
+  /* Modern shadow */
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+  
+  /* Decorative top border */
+  border-top: 4px solid var(--primary-purple);
+}
+
+/* --- Gradient Title --- */
+.manage-properties-container h2 {
+  text-align: center;
+  margin-bottom: 2rem;
+  font-size: 2rem;
+  font-weight: 700;
+
+  /* Gradient text */
+  background: linear-gradient(90deg, var(--primary-purple), var(--accent-pink));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* --- Styled Error Message --- */
+.error-msg {
+  font-weight: 500;
+  text-align: center;
+  padding: 0.75rem;
+  border-radius: 8px;
+  margin-bottom: 1.5rem;
+  
+  color: #d90429;
+  background-color: #ffe0e6;
+  border: 1px solid #d90429;
+}
+
+/* --- Modern Properties Table --- */
+.properties-table {
+  width: 100%;
+  border-collapse: collapse; /* Keep this */
+  margin-top: 1rem;
+  
+  /* Add radius and hide overflow */
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.properties-table th,
+.properties-table td {
+  /* Remove old borders */
+  border: none;
+  /* Add modern horizontal border */
+  border-bottom: 1px solid #eee;
+  
+  padding: 1rem; /* More padding */
+  text-align: left; /* Better for readability */
+  vertical-align: middle;
+}
+
+/* --- Table Header --- */
+.properties-table th {
+  background-color: #f8f9fa; /* Light, clean header */
+  color: var(--deep-blue-text);
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* --- Table Rows --- */
+.properties-table tr {
+  background-color: #fff;
+  transition: background-color 0.2s ease;
+}
+
+/* Removed zebra striping for a cleaner look */
+
+.properties-table tr:hover {
+  background-color: #f8f9fa; /* Subtle hover */
+}
+
+.properties-table tr:last-child td {
+  border-bottom: none; /* No border on last row */
+}
+
+.properties-table img {
+  max-width: 80px;
+  height: 50px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+/* --- Attractive Action Buttons --- */
+.properties-table button {
+  margin: 0 4px;
+  padding: 0.5rem 0.8rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  color: rgb(69, 21, 158);
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.properties-table button:hover {
+  transform: scale(1.05);
+  filter: brightness(1.1);
+}
+
+/* Edit Button (Purple) */
+.properties-table .btn-edit {
+  background-color: var(--primary-purple);
+}
+
+/* Delete Button (Pink) */
+.properties-table .btn-delete {
+  background-color: var(--accent-pink);
+}
+
+/* --- Helper class for centering button column --- */
+/* In your React component, add:
+  <th className="action-cell-header">Actions</th>
+  ...
+  <td className="action-cell">
+    <button>...</button>
+  </td>
+*/
+.action-cell,
+.action-cell-header {
+  text-align: center;
+}

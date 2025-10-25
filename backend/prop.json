@@ -1,0 +1,72 @@
+[
+  {
+    "title": "Luxury Villa in Mumbai",
+    "description": "Spacious 4BHK villa with private pool and garden view.",
+    "price": 4500000,
+    "location": "Mumbai",
+    "image": "/uploads/prop1.jpg"
+  },
+  {
+    "title": "Modern Apartment in Delhi",
+    "description": "Luxury 3BHK apartment with skyline views.",
+    "price": 120000,
+    "location": "Delhi",
+    "image": "/uploads/prop2.jpg"
+  },
+  {
+    "title": "Beachside House in Goa",
+    "description": "Beautiful 2BHK beach home with ocean view.",
+    "price": 300000,
+    "location": "Goa",
+    "image": "/uploads/prop3.jpg"
+  },
+  {
+    "title": "Penthouse Suite in Banglore",
+    "description": "Elegant 3BHK penthouse with city view.",
+    "price": 500000,
+    "location": "Banglore",
+    "image": "/uploads/prop4.jpg"
+  },
+  {
+    "title": "Countryside Cottage in Coorg",
+    "description": "Cozy 2BHK cottage with garden.",
+    "price": 1500000,
+    "location": "Coorg",
+    "image": "/uploads/prop5.jpg"
+  },
+  {
+    "title": "Family Home in Vellore",
+    "description": "Spacious 3BHK home with backyard.",
+    "price": 250000,
+    "location": "Vellore",
+    "image": "/uploads/prop6.jpg"
+  },
+  {
+    "title": "Modern Loft in Pune",
+    "description": "Stylish 2BHK loft with open space.",
+    "price": 400000,
+    "location": "Pune",
+    "image": "/uploads/prop7.jpg"
+  },
+  {
+    "title": "Lakefront Villa in Udaipur",
+    "description": "Luxury villa with lake view and private dock.",
+    "price": 6000000,
+    "location": "Udaipur",
+    "image": "/uploads/prop8.jpg"
+  },
+  {
+    "title": "Downtown Studio in Hyderabad",
+    "description": "Compact 1BHK studio in downtown area.",
+    "price": 900000,
+    "location": "Hydrabad",
+    "image": "/uploads/prop9.jpg"
+  },
+  {
+    "title": "Mountain Cabin in Shimla",
+    "description": "Rustic 2BHK cabin with mountain views.",
+    "price": 2000000,
+    "location": "Shilmla",
+    "image": "/uploads/prop10.jpg"
+  }
+]

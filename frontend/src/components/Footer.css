@@ -1,0 +1,60 @@
+/* Add these variables if you haven't already from our previous conversation */
+:root {
+  --primary-purple: #6a11cb;
+  --accent-pink: #f7797d;
+  --light-blue: #89f7fe;
+  --dark-blue: #3a3f51; /* Using this for the main footer background */
+  --white: #ffffff;
+}
+
+.footer {
+  /* Using your chosen dark-blue for the background */
+  background-color: var(--dark-blue);
+  
+  color: #f8f9fa; /* Keeping a light text color */
+  padding: 2rem 0;
+  text-align: center;
+  margin-top: auto; /* Sticking it to the bottom */
+
+  /* --- GLOWY EFFECT --- */
+  /* This creates a soft, colored glow around the footer */
+  box-shadow: 
+    0 -5px 20px rgba(106, 17, 203, 0.4), /* Purple glow from primary-purple */
+    0 -5px 30px rgba(247, 121, 125, 0.3); /* Pink glow from accent-pink */
+  /* You can adjust the spread (last value) and blur (second to last)
+     to make it more or less intense. */
+  
+  border-top: 1px solid rgba(137, 247, 254, 0.2); /* Subtle light-blue border for extra shine */
+}
+
+.footer .container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.footer-links {
+  margin-top: 0.5rem;
+}
+
+.footer-links a {
+  /* Using light-blue for links to make them stand out and feel glowy */
+  color: var(--light-blue);
+  text-decoration: none;
+  margin: 0 0.5rem;
+  
+  /* Add a subtle transition for hover */
+  transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+  /* On hover, make them accent-pink with a slight text shadow for extra glow */
+  color: var(--accent-pink);
+  text-decoration: none; /* No underline, text shadow is enough */
+  text-shadow: 0 0 8px rgba(247, 121, 125, 0.7);
+}
+
+/* Optional: Add a subtle text shadow to the main footer text for a soft glow */
+.footer p {
+  text-shadow: 0 0 5px rgba(255, 255, 255, 0.2);
+}

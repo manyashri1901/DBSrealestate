@@ -1,0 +1,73 @@
+/* --- Main Navbar --- */
+.admin-navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background-color: #1f2937; /* Keeping your dark color */
+  color: #fff;
+  
+  /* "Glow" shadow on the bottom edge (matches admin-header) */
+  box-shadow: 
+    0 5px 20px rgba(106, 17, 203, 0.3), /* Purple glow */
+    0 5px 30px rgba(247, 121, 125, 0.2); /* Pink glow */
+    
+  /* Subtle light-blue border for extra shine */
+  border-bottom: 1px solid rgba(137, 247, 254, 0.2); 
+  
+  position: relative;
+  z-index: 10;
+}
+
+/* --- Nav Links Container --- */
+.navbar-links {
+  display: flex;
+  align-items: center;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  gap: 1.5rem; /* Use gap for spacing */
+}
+
+/* --- Nav Links --- */
+.admin-navbar a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  padding: 0.25rem 0;
+  margin-right: 0; /* Removed, using gap on parent */
+
+  /* Modern underline hover effect */
+  border-bottom: 2px solid transparent;
+  transition: all 0.3s ease;
+}
+
+.admin-navbar a:hover {
+  text-decoration: none; /* Remove default underline */
+  color: var(--light-blue); /* Use brand color on hover */
+  border-bottom-color: var(--light-blue);
+}
+
+/* --- Attractive Logout Button --- */
+.logout-btn {
+  /* Overriding default red */
+  background: linear-gradient(90deg, var(--primary-purple), var(--accent-pink));
+  color: #fff;
+  border: none;
+  padding: 0.6rem 1.2rem; /* Standardized padding */
+  cursor: pointer;
+  border-radius: 8px; /* Standardized radius */
+  font-weight: 600;
+  font-size: 0.9rem;
+  
+  /* "Glow" shadow */
+  box-shadow: 0 4px 15px rgba(106, 17, 203, 0.2);
+  transition: all 0.3s ease;
+}
+
+.logout-btn:hover {
+  /* "Lift" hover effect */
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(106, 17, 203, 0.3);
+  filter: brightness(1.1);
+}

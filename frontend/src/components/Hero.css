@@ -1,0 +1,132 @@
+/* --- Hero Section --- */
+
+.hero {
+  position: relative;
+  height: 60vh; /* 60% of the viewport height */
+  background: url('https://images.unsplash.com/photo-1560518883-ce09059ee41f?q=80&w=1973')
+    no-repeat center center/cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+}
+
+/* This overlay is more complex: it's a dark gradient *plus*
+  a subtle purple tint to match your brand.
+*/
+.hero::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: 
+    linear-gradient(45deg, rgba(106, 17, 203, 0.2), rgba(0, 0, 0, 0.4)),
+    linear-gradient(to bottom, rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.7));
+}
+
+/* --- "Frosted Glass" Content Box --- */
+.hero-content {
+  position: relative; /* Sits on top of the overlay */
+  z-index: 1;
+  padding: 2rem;
+  
+  /* The Glass Effect */
+  background-color: rgba(255, 255, 255, 0.1); /* Slight white tint */
+  backdrop-filter: blur(10px); /* The "frost" */
+  -webkit-backdrop-filter: blur(10px); /* Safari support */
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+
+  /* Ensure it doesn't touch edges on mobile */
+  width: 90%;
+  max-width: 800px;
+}
+
+.hero-content h1 {
+  /* Responsive font size: 
+     min 2rem, preferred 5vw, max 3rem */
+  font-size: clamp(2rem, 5vw, 3rem);
+  margin-bottom: 1rem;
+  text-shadow: 0 2px 4px rgba(0,0,0,0.5);
+}
+
+.hero-content p {
+  font-size: clamp(1rem, 2.5vw, 1.25rem);
+  margin-bottom: 1.5rem;
+  font-weight: 300;
+  text-shadow: 0 1px 3px rgba(0,0,0,0.5);
+}
+
+/* --- Responsive Search Bar --- */
+.hero-search {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  max-width: 500px; /* Constrains search bar width */
+  margin: 0 auto;
+}
+
+.hero-search input {
+  flex-grow: 1; /* Takes up available space */
+  min-width: 150px; /* Won't get too small */
+  padding: 0.8rem 1rem;
+  border: 1px solid transparent;
+  border-radius: 8px 0 0 8px; /* More rounded */
+  font-size: 1rem;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.hero-search input:focus {
+  border-color: var(--primary-purple);
+  box-shadow: 0 0 0 3px rgba(106, 17, 203, 0.3);
+}
+
+/* --- Attractive Search Button --- */
+.hero-search button {
+  padding: 0.8rem 1.5rem;
+  border: none;
+  
+  /* The gradient from your header buttons */
+  background: linear-gradient(90deg, var(--primary-purple), var(--accent-pink));
+  box-shadow: 0 4px 15px rgba(106, 17, 203, 0.2);
+
+  color: white;
+  cursor: pointer;
+  border-radius: 0 8px 8px 0;
+  font-size: 1rem;
+  font-weight: bold;
+  
+  /* The modern hover from your header */
+  transition: all 0.3s ease;
+}
+
+.hero-search button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(106, 17, 203, 0.3);
+  filter: brightness(1.1);
+}
+
+/* --- Mobile Responsiveness --- */
+@media (max-width: 500px) {
+  .hero {
+    height: 70vh; /* Taller on mobile for content */
+  }
+
+  .hero-search {
+    flex-direction: column; /* Stack input and button */
+  }
+
+  .hero-search input {
+    border-radius: 8px; /* Full radius */
+    margin-bottom: 0.5rem;
+  }
+
+  .hero-search button {
+    border-radius: 8px; /* Full radius */
+  }
+}

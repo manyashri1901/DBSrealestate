@@ -1,0 +1,80 @@
+.header {
+  background-color: var(--white);
+  /* A softer, more professional shadow */
+  box-shadow: 0 4px 12px var(--shadow-color);
+  padding: 1rem 0;
+  border-bottom: 1px solid #eee; /* Subtle bottom border */
+}
+
+.header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header-logo {
+  font-size: 1.5rem;
+  font-weight: 700; /* Bolder */
+  /* Using your brand purple! */
+  color: var(--primary-purple);
+  text-decoration: none;
+}
+
+.header-nav {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem; /* A bit more spacing */
+}
+
+.header-nav a {
+  color: var(--deep-blue-text);
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+  padding: 0.25rem 0;
+  border-bottom: 2px solid transparent;
+}
+
+.header-nav a:hover {
+  /* Hover effect matches the logo color */
+  color: var(--primary-purple);
+  border-bottom-color: var(--primary-purple);
+}
+
+.header-username {
+  margin-left: 1rem;
+  font-weight: 500;
+  color: var(--deep-blue-text);
+}
+
+/* --- The "Attractive" Buttons --- */
+
+.logout-btn,
+.signup-btn,
+.admin-action-btn,
+.admin-panel-btn {
+  border: none;
+  /* The attractive gradient */
+  background: linear-gradient(90deg, var(--primary-purple), var(--accent-pink));
+  color: var(--white);
+  padding: 0.6rem 1.2rem;
+  border-radius: 8px; /* Slightly more rounded */
+  cursor: pointer;
+  font-weight: 600;
+  
+  /* Modern transition for hover */
+  transition: all 0.3s ease;
+  
+  /* A "glow" shadow from the purple */
+  box-shadow: 0 4px 15px rgba(106, 17, 203, 0.2);
+}
+
+.logout-btn:hover,
+.signup-btn:hover,
+.admin-action-btn:hover,
+.admin-panel-btn:hover {
+  /* Modern hover: lift up and increase glow */
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(106, 17, 203, 0.3);
+  filter: brightness(1.1); /* Makes the gradient pop */
+}

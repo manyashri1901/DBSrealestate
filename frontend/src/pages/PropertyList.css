@@ -1,0 +1,190 @@
+/* --- Container --- */
+.property-list-container {
+  max-width: 1200px;
+  margin: 2rem auto;
+  padding: 1rem;
+}
+
+/* --- Upgraded Filter Bar --- */
+.filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem; /* More spacing */
+  margin-bottom: 2rem;
+  align-items: center;
+  
+  /* Makes it look like a "panel" */
+  background-color: #fff;
+  padding: 1rem;
+  border-radius: 12px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.06);
+}
+
+/* --- Modern Input Field --- */
+.input-field {
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  flex: 1 1 150px;
+  min-width: 120px;
+  font-size: 0.95rem;
+  transition: all 0.3s ease;
+}
+
+/* "Glow" effect on focus */
+.input-field:focus {
+  outline: none;
+  border-color: var(--primary-purple);
+  box-shadow: 0 0 0 3px rgba(106, 17, 203, 0.2);
+}
+
+/* --- Styled Checkbox --- */
+.featured-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--deep-blue-text);
+  cursor: pointer;
+}
+/* Custom checkbox color */
+.featured-checkbox input[type="checkbox"] {
+  accent-color: var(--primary-purple);
+}
+
+/* --- Attractive Gradient Button --- */
+.btn-apply {
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  
+  /* The gradient from your header */
+  background: linear-gradient(90deg, var(--primary-purple), var(--accent-pink));
+  color: #fff;
+  
+  /* The "glow" shadow and transition */
+  box-shadow: 0 4px 15px rgba(106, 17, 203, 0.2);
+  transition: all 0.3s ease;
+}
+
+.btn-apply:hover {
+  /* The "lift" hover effect */
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(106, 17, 203, 0.3);
+  filter: brightness(1.1);
+}
+
+/* --- Property Grid --- */
+.property-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.5rem; /* More gap */
+}
+
+/* --- Property Card --- */
+/* Tip: Wrap your card in an <a> tag with this class for better UX */
+.property-card-link {
+  text-decoration: none;
+  color: inherit;
+}
+
+.property-card {
+  background-color: #fff;
+  border-radius: 12px;
+  /* Softer, more modern shadow */
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.06);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: all 0.3s ease;
+  height: 100%; /* Ensures cards in a row are same height */
+}
+
+/* Modern hover: lift AND grow shadow */
+.property-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.1);
+}
+
+/* --- Property Image --- */
+.property-image {
+  width: 100%;
+  height: 200px; /* Slightly taller */
+  object-fit: cover;
+}
+
+/* --- Property Info --- */
+.property-info {
+  padding: 1rem 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  flex-grow: 1; /* Pushes button to bottom */
+}
+
+.property-info h3 {
+  margin: 0;
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: var(--deep-blue-text);
+  transition: color 0.3s ease;
+}
+
+/* Title changes color on card hover */
+.property-card:hover h3 {
+  color: var(--primary-purple);
+}
+
+.property-info .location {
+  font-size: 0.9rem;
+  color: #777;
+}
+
+.property-info .price {
+  font-weight: 700;
+  font-size: 1.15rem;
+  /* Use brand purple for key info */
+  color: var(--primary-purple); 
+}
+
+/* --- Attractive Featured Badge --- */
+.featured-badge {
+  display: inline-block;
+  /* Use accent-pink for a "hot" look */
+  background-color: var(--accent-pink); 
+  color: #fff;
+  padding: 0.25rem 0.6rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  border-radius: 4px;
+  margin-top: 0.2rem;
+  align-self: flex-start; /* Stops it from stretching */
+}
+
+/* --- "Ghost" Button (Secondary Action) --- */
+.btn-view {
+  margin-top: auto; /* Pushes to bottom */
+  margin: 1rem 1.25rem; /* Match padding */
+  padding: 0.6rem;
+  border-radius: 8px;
+  
+  /* "Ghost" button style */
+  background-color: transparent;
+  border: 2px solid var(--primary-purple);
+  color: var(--primary-purple);
+  
+  text-align: center;
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn-view:hover {
+  /* On hover, fill in */
+  background-color: var(--primary-purple);
+  color: #fff;
+}

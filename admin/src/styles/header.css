@@ -1,0 +1,82 @@
+.admin-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background-color: #1e293b; /* Keeping your dark blue-gray */
+  color: white;
+  
+  /* "Glow" shadow on the bottom edge */
+  box-shadow: 
+    0 5px 20px rgba(106, 17, 203, 0.3), /* Purple glow */
+    0 5px 30px rgba(247, 121, 125, 0.2); /* Pink glow */
+    
+  /* Subtle light-blue border for extra shine */
+  border-bottom: 1px solid rgba(137, 247, 254, 0.2); 
+  
+  /* Ensures it's on top */
+  position: relative;
+  z-index: 10;
+}
+
+/* --- Gradient Logo Title --- */
+.admin-header .logo h1 {
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: 700;
+
+  /* Gradient text */
+  background: linear-gradient(90deg, var(--primary-purple), var(--accent-pink));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* --- Nav Links --- */
+.admin-nav {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem; /* Use gap for spacing */
+}
+
+.admin-nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  padding: 0.25rem 0;
+  
+  /* Modern underline hover effect */
+  border-bottom: 2px solid transparent;
+  transition: all 0.3s ease;
+}
+
+.admin-nav a:hover {
+  color: var(--light-blue); /* Use brand color on hover */
+  border-bottom-color: var(--light-blue);
+}
+
+/* --- Attractive Logout Button --- */
+/* This styles the <button> from your React component */
+.admin-nav .logout-btn {
+  padding: 0.6rem 1.2rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 0.9rem;
+  
+  /* The gradient from your main site */
+  background: linear-gradient(90deg, var(--primary-purple), var(--accent-pink));
+  color: var(--white);
+  
+  /* The "glow" shadow */
+  box-shadow: 0 4px 15px rgba(106, 17, 203, 0.2);
+  transition: all 0.3s ease;
+}
+
+.admin-nav .logout-btn:hover {
+  /* The "lift" hover effect */
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(106, 17, 203, 0.3);
+  filter: brightness(1.1);
+}

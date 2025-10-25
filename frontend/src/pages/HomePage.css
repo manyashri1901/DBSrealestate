@@ -1,0 +1,46 @@
+.home-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 1rem; /* Added more vertical padding */
+}
+
+.home-title {
+  text-align: center;
+  margin: 2rem 0 3rem 0; /* More bottom margin for spacing */
+  font-weight: 700; /* Bolder */
+  font-size: clamp(2rem, 5vw, 2.75rem); /* Responsive font size */
+  position: relative; /* Needed for the underline */
+  padding-bottom: 0.5rem; /* Space for the underline */
+
+  /* --- The Attractive Gradient Text --- */
+
+  /* 1. Fallback for older browsers */
+  color: var(--primary-purple);
+
+  /* 2. The gradient (same as your buttons) */
+  background: linear-gradient(90deg, var(--primary-purple), var(--accent-pink));
+
+  /* 3. Clip the background to the text */
+  -webkit-background-clip: text;
+  background-clip: text;
+
+  /* 4. Make the text color transparent to show the gradient */
+  color: transparent;
+}
+
+/* --- Adds a clean, decorative underline --- */
+.home-title::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  
+  width: 80px; /* Adjust width as you like */
+  height: 4px;
+  
+  /* Use the gradient for the line too! */
+  background: linear-gradient(90deg, var(--primary-purple), var(--accent-pink));
+  opacity: 0.8;
+  border-radius: 2px;
+}

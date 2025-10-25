@@ -1,0 +1,19 @@
+.admin-footer {
+  text-align: center;
+  /* --- REDUCED PADDING --- */
+  padding: 0.8rem 1rem; /* Was 1.25rem 1rem */
+  
+  background-color: #1e293b; 
+  color: #f8f9fa; 
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  
+  /* --- GLOWY EFFECT --- */
+  box-shadow: 
+    0 -5px 20px rgba(106, 17, 203, 0.4), /* Purple glow */
+    0 -5px 30px rgba(247, 121, 125, 0.3); /* Pink glow */
+  
+  border-top: 1px solid rgba(137, 247, 254, 0.2); 
+  z-index: 10; 
+}

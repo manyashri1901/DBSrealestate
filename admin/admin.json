@@ -1,0 +1,12 @@
+{
+  "name": "Admin",
+  "email": "admin@realestate.com",
+  "password": "$2b$10$7GkHk1nS6kJqFvY5tM1A1eQ6G3XlCk8r8BzX9kLkE1h3r4u5vW1xO",
+  "role": "admin",
+  "createdAt": {
+    "$date": "2025-10-24T10:00:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-24T10:00:00.000Z"
+  }
+}

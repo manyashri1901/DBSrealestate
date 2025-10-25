@@ -1,0 +1,141 @@
+/* --- Add Property Container --- */
+.add-property-container {
+  max-width: 600px;
+  margin: 20px auto;
+  padding: 2rem 2.5rem; /* More padding */
+  background-color: #fff; /* Changed from gray */
+  border-radius: 12px;
+  
+  /* Softer, more modern shadow */
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+  
+  /* Decorative top border */
+  border-top: 4px solid var(--primary-purple);
+}
+
+/* --- Gradient Title --- */
+.add-property-container h2 {
+  text-align: center;
+  margin-bottom: 2rem; /* More spacing */
+  font-size: 2rem;
+  font-weight: 700;
+
+  /* Gradient text */
+  background: linear-gradient(90deg, var(--primary-purple), var(--accent-pink));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* --- Form Layout --- */
+.add-property-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem; /* More gap */
+}
+
+/* (Optional but recommended) Grouping labels and inputs */
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+.form-group label {
+  font-weight: 600;
+  color: var(--deep-blue-text);
+}
+
+/* --- Modern Inputs --- */
+.add-property-form input[type="text"],
+.add-property-form input[type="number"],
+.add-property-form textarea { /* Added textarea for description */
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+/* "Glow" effect on focus */
+.add-property-form input[type="text"]:focus,
+.add-property-form input[type="number"]:focus,
+.add-property-form textarea:focus {
+  outline: none;
+  border-color: var(--primary-purple);
+  box-shadow: 0 0 0 3px rgba(106, 17, 203, 0.2);
+}
+
+/* --- Styled File Input --- */
+.add-property-form input[type="file"] {
+  font-size: 0.95rem;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 0.5rem;
+}
+.add-property-form input[type="file"]::file-selector-button {
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 6px;
+  background: linear-gradient(90deg, var(--primary-purple), var(--accent-pink));
+  color: var(--white);
+  font-weight: 600;
+  cursor: pointer;
+  margin-right: 1rem;
+  transition: all 0.3s ease;
+}
+.add-property-form input[type="file"]::file-selector-button:hover {
+  filter: brightness(1.1);
+}
+
+
+/* --- Attractive Gradient Button --- */
+.add-property-form button {
+  padding: 0.75rem 1.5rem;
+  background: linear-gradient(90deg, var(--primary-purple), var(--accent-pink));
+  color: white;
+  border: none;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  
+  /* "Glow" shadow */
+  box-shadow: 0 4px 15px rgba(106, 17, 203, 0.2);
+}
+
+.add-property-form button:hover:not(:disabled) {
+  /* "Lift" hover effect */
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(106, 17, 203, 0.3);
+  filter: brightness(1.1);
+}
+
+.add-property-form button:disabled {
+  background: #aaa; /* Flatter disabled color */
+  box-shadow: none;
+  cursor: not-allowed;
+}
+
+/* --- Styled Messages --- */
+.error-msg,
+.success-msg {
+  font-weight: 500;
+  text-align: center;
+  padding: 0.75rem;
+  border-radius: 8px;
+  margin-top: 1rem;
+}
+
+.error-msg {
+  color: #d90429;
+  background-color: #ffe0e6;
+  border: 1px solid #d90429;
+}
+
+.success-msg {
+  color: #008000;
+  background-color: #e6f7e6;
+  border: 1px solid #008000;
+}

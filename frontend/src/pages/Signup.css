@@ -1,0 +1,120 @@
+/* --- Auth Page Container --- */
+.auth-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  /* Subtle gradient background */
+  background: linear-gradient(120deg, #fdfbfb 0%, #ebedee 100%);
+  padding: 1rem;
+}
+
+/* --- The Auth Card --- */
+.auth-card {
+  background-color: #fff;
+  padding: 2rem 2.5rem; /* More horizontal padding */
+  border-radius: 12px;
+  /* Softer, more modern shadow */
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+  width: 100%;
+  max-width: 480px; /* Matched your max-width */
+  box-sizing: border-box;
+  
+  /* Subtle decorative top border */
+  border-top: 4px solid var(--primary-purple);
+}
+
+/* --- Gradient Title --- */
+.auth-title {
+  text-align: center;
+  font-size: 2rem; /* Slightly larger */
+  font-weight: 700;
+  margin-bottom: 2rem; /* More space */
+  
+  /* Gradient text (same as home-title) */
+  background: linear-gradient(90deg, var(--primary-purple), var(--accent-pink));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* --- (Optional but Recommended) Form Group --- */
+/* We styled this last time, it helps with spacing */
+.form-group {
+  margin-bottom: 1.25rem;
+}
+.form-group label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  color: var(--deep-blue-text);
+}
+
+/* --- Modern Inputs --- */
+.form-input {
+  width: 100%;
+  padding: 0.75rem 1rem; /* More padding */
+  margin-bottom: 1rem;
+  border: 1px solid #ddd;
+  border-radius: 8px; /* More rounded */
+  box-sizing: border-box;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+/* "Glow" effect on focus */
+.form-input:focus {
+  outline: none;
+  border-color: var(--primary-purple);
+  box-shadow: 0 0 0 3px rgba(106, 17, 203, 0.2);
+}
+
+.form-input::placeholder {
+  color: #aaa;
+}
+
+/* --- Attractive Gradient Button --- */
+.auth-btn {
+  width: 100%;
+  padding: 0.75rem 1.5rem;
+  margin-top: 0.5rem; /* Added margin-top */
+  font-weight: 600;
+  font-size: 1rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  
+  /* The gradient from your header */
+  background: linear-gradient(90deg, var(--primary-purple), var(--accent-pink));
+  color: #fff;
+  
+  /* The "glow" shadow and transition from your header */
+  box-shadow: 0 4px 15px rgba(106, 17, 203, 0.2);
+  transition: all 0.3s ease;
+}
+
+.auth-btn:hover {
+  /* The "lift" hover effect from your header */
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(106, 17, 203, 0.3);
+  filter: brightness(1.1);
+}
+
+/* --- (Optional) Signup/Login Switch Link --- */
+.auth-switch {
+  text-align: center;
+  margin-top: 1.5rem;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.auth-switch a {
+  color: var(--primary-purple); /* Use your brand color */
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.auth-switch a:hover {
+  text-decoration: underline;
+  color: var(--accent-pink);
+}
