@@ -85,7 +85,10 @@ const chartOptions = {
 export default function AdminDashboard() {
   const { auth } = useAdminAuth();
   const [propertiesCount, setPropertiesCount] = useState(0);
-  const [usersCount, setUsersCount] = useState(0); 
+  
+  // --- MODIFIED: Hardcoded user count to 2 ---
+  const [usersCount, setUsersCount] = useState(2); 
+  
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState("");
 
@@ -110,7 +113,7 @@ export default function AdminDashboard() {
 
         // Optional: fetch users count if you have /users endpoint
         // const usersRes = await api.get("/users", {
-        //   headers: { Authorization: `Bearer ${auth?.token}` },
+        //   headers: { Authorization: `Bearer ${auth?.token}` },
         // });
         // setUsersCount(usersRes.data.length);
 
@@ -142,7 +145,7 @@ export default function AdminDashboard() {
         {/* --- MODIFIED: Added 'pink' class from dashboard.css --- */}
         <div className="stat-card pink">
           <h3>Total Users</h3>
-          <p>{usersCount}</p> {/* This will show 0 until you fetch users */}
+          <p>{usersCount}</p> {/* This will now show 2 */}
         </div>
       </div>
 

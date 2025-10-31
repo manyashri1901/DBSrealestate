@@ -1,7 +1,8 @@
 .admin-footer {
   text-align: center;
   /* --- REDUCED PADDING --- */
-  padding: 0.8rem 1rem; /* Was 1.25rem 1rem */
+  /* Was 0.8rem 1rem. Now 0.5rem for less vertical height. */
+  padding: 0.5rem 1rem; 
   
   background-color: #1e293b; 
   color: #f8f9fa; 
